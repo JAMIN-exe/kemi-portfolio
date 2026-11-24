@@ -17,7 +17,7 @@ export default function Cart() {
       "Please send me the exact pricing. Thank you!",
     ].join("\n");
 
-    const url = `http://wa.me/2348182673003?text=${encodeURIComponent(message)}`;
+    const url = `http://wa.me/2348133563614?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
   }
 
