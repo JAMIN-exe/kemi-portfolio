@@ -52,7 +52,7 @@ export default function About() {
             <p>
               Kemi Taiwo (b. 1996) is a photographer and digital artist based in
               Lagos, Nigeria, who utilizes visual storytelling as a profound
-              medium for self-expression. Historically drawn to the poetic depth
+              medium for self-expression. Originally drawn to the poetic depth
               and nostalgia of black-and-white portraiture, Taiwo has recently
               expanded her practice into mixed-media digital collage and
               photo-illustration.
