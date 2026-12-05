@@ -10,8 +10,8 @@ export const sizes = [
 
 const prints = [
   { id: 1, title: "AT SEA", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/AT SEA.webp", orientation: "landscape" },
-  { id: 2, title: "COMMUNAL LIVING I", price: "₦200,000 — ₦700,000", image: "/PrintShop/COMMUNAL LIVING I.webp", orientation: "landscape" },
-  { id: 3, title: "COMMUNAL LIVING II", price: "₦200,000 — ₦700,000", image: "/PrintShop/COMMUNAL LIVING II.webp", orientation: "landscape" },
+  { id: 2, title: "COMMUNAL LIVING I", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/COMMUNAL LIVING I.webp", orientation: "landscape" },
+  { id: 3, title: "COMMUNAL LIVING II", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/COMMUNAL LIVING II.webp", orientation: "landscape" },
   { id: 4, title: "IN THE STILLNESS OF LIGHT", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/IN THE STILLNESS OF LIGHT.webp", orientation: "portrait" },
   { id: 5, title: "JOY IS COMING WITH THE RISING SUN", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/JOY IS COMING WITH THE RISING SUN.webp", orientation: "portrait" },
   { id: 6, title: "MIND TRAVEL", price: "₦200,000 — ₦1,000,000", image: "/PrintShop/MIND TRAVEL.webp", orientation: "portrait" },
