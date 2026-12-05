@@ -54,8 +54,7 @@ export default function About() {
               Lagos, Nigeria, who utilizes visual storytelling as a profound
               medium for self-expression. Originally drawn to the poetic depth
               and nostalgia of black-and-white portraiture, Taiwo has recently
-              expanded her practice into mixed-media digital collage and
-              photo-illustration.
+              expanded her practice into mixed-media digital collage.
             </p>
             <p>
               Taiwo's work has been exhibited at the 3rd and 5th editions of the
